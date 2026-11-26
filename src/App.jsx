@@ -1,179 +1,130 @@
-// ============================================================
-// React Hooks
-// ============================================================
-import { useState } from "react";
+// Import React Hooks
+import { useContext } from "react";
 
-// ============================================================
-// Components
-// ============================================================
+// Import UI Components
 import Header from "./Components/Header/Header";
-import IconScrollBar from "./Components/IconScrollBar";
 import HeroSection from "./Components/HeroSection/HeroSection";
-import MainSection from "./Components/MainSection/MainSection";
-import ContactUS from "./Components/ContactUS/ContactUS";
+import ScrollIndicator from "./Components/Scroll Indicator Section/ScrollIndicator";
+import PersonalStats from "./Components/Personal Stats Section/PersonalStats";
+import PortfolioContent from "./Components/MainSection/PortfolioContent";
+import ContactUsSection from "./Components/ContactUS Section/ContactUsSection";
 import Footer from "./Components/Footer/Footer";
-import Stats from "./Components/HeroSection/States";
-import ScrollIndicator from "./Components/Scroll indicator/ScrollIndicator";
+import ScrollToTopButton from "./Components/ScrollToTopButton";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import DarkMode from "./context/ContextDarkMode";
+// Import Dark Mode Context
+import ContextDarkMode from "./context/ContextDarkMode";
 
-// ============================================================
-// Hooks
-// ============================================================
+// Import Custom Hooks
 import useDocumentLanguage from "./Hook/useDocumentLanguage";
 
-// ============================================================
-// Material UI
-// ============================================================
+// Import Material UI Components
 import Divider from "@mui/material/Divider";
 
-// ============================================================
-// Component
-// ============================================================
 export default function App() {
-  // ============================================================
-  // Dark Mode
-  // ============================================================
-  const [darkMode, setDarkMode] = useState(false);
+  // Get Dark Mode Context
+  const { darkMode } = useContext(ContextDarkMode);
 
-  // ============================================================
-  // Document Language
-  // ============================================================
+  // Initialize Document Language
   useDocumentLanguage();
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const appStyle = darkMode ? "bg-[#f5f4f4]" : "bg-[#0e0d0d]";
+  // APP Styles
+  const appStyles = {
+    // Main Layout
+    page: darkMode ? "bg-[#f5f4f4]" : "bg-[#0e0d0d]",
 
-  const mainContainerStyle = `
-    sm:mx-0
-    pt-6
-    img
-    ${darkMode ? "bg-white" : "bg-black"}
-  `;
+    mainContainer: `sm:mx-0 pt-6 img ${darkMode ? "bg-white" : "bg-black"}`,
 
-  const headerContainerStyle = `
-    Container-Header
-  `;
+    // Section Containers
+    headerSection: "Container-Header",
 
-  const heroContainerStyle = `
-    container-mainSection
-    overflow-hidden
-  `;
+    heroSection: `container-mainSection overflow-hidden`,
 
-  const statsContainerStyle = `
-    mt-50
-  `;
+    statsSection: "mt-50",
 
-  const mainSectionContainerStyle = `
-    Container-MainSection
-    mt-50
-    lg:mx-15
-    mx-5
-  `;
+    mainSection: `Container-MainSection mt-60 lg:mx-15 mx-5`,
 
-  const contactContainerStyle = `
-    Container-MainSection
-    mt-100
-    lg:mx-0
-    mx-6
-  `;
+    contactSection: `Container-MainSection mt-70 lg:mx-0 mx-6`,
 
-  const dividerContainerStyle = `
-    mt-70
-  `;
+    // Divider
+    dividerContainer: "mt-70",
 
-  const dividerStyle = darkMode ? "bg-black/5" : "bg-white/20";
+    divider: darkMode ? "bg-black/1" : "bg-red-100/20",
+  };
 
-  // ============================================================
-  // Render
-  // ============================================================
   return (
-    <>
-      {/* ======================================================
-          Start Component App UI
-      ====================================================== */}
-
-      <DarkMode.Provider
-        value={{
-          darkMode: darkMode,
-          setDarkMode: setDarkMode,
-        }}
-      >
-        <div className={appStyle}>
-          <div className={mainContainerStyle}>
-            {/* Header */}
-            <div className={headerContainerStyle}>
-              <Header />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Hero Section */}
-            <div className={heroContainerStyle}>
-              <HeroSection />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Scroll Indicator */}
-            <ScrollIndicator />
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Stats */}
-            <div className={statsContainerStyle}>
-              <Stats />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Main Section */}
-            <div className={mainSectionContainerStyle}>
-              <MainSection />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Contact US */}
-            <div className={contactContainerStyle} id="Contact">
-              <ContactUS />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Divider */}
-            <div className={dividerContainerStyle}>
-              <Divider className={dividerStyle} />
-            </div>
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Footer */}
-            <Footer />
-
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
-
-            {/* Scroll To Top */}
-            <IconScrollBar />
-          </div>
+    <main className={appStyles}>
+      <div className={appStyles.mainContainer}>
+        {/* Header  =>  OK */}
+        <div className={appStyles.headerSection}>
+          <Header />
         </div>
-      </DarkMode.Provider>
-      {/* ======================================================
-          End Component App UI
-      ====================================================== */}
-    </>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Hero Section  =>  OK */}
+        <div className={appStyles.heroSection} id="Home">
+          <HeroSection />
+        </div>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Scroll Indicator  =>  OK */}
+        <ScrollIndicator />
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Personal Stats  =>  OK */}
+        <div className={appStyles.statsSection}>
+          <PersonalStats />
+        </div>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Portfolio Content  => OK */}
+        <div className={appStyles.mainSection}>
+          <PortfolioContent />
+        </div>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Contact US  =>  OK */}
+        <div className={appStyles.contactSection} id="Contact">
+          <ContactUsSection />
+        </div>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Divider  =>  OK */}
+        <div className={appStyles.dividerContainer}>
+          <Divider className={appStyles.divider} />
+        </div>
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Footer  => OK */}
+        <Footer />
+
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////////////////////// */}
+
+        {/* Scroll To Top  =>  NO */}
+        <ScrollToTopButton />
+      </div>
+    </main>
   );
 }

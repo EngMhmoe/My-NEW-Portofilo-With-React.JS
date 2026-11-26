@@ -1,95 +1,79 @@
-//============================================================
-// React
-//============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-//============================================================
-// Context
-//============================================================
-import DarkMode from "../../../context/ContextDarkMode";
-
-//============================================================
-// Translation
-//============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-//============================================================
-// Animations
-//============================================================
+// Import Dark Mode Context
+import ContextDarkMode from "../../../context/ContextDarkMode";
+
+// Import Motion
 import { motion } from "motion/react";
 
-//============================================================
-// Components
-//============================================================
+// Import UI Components
 import TextType from "../../ReactBits/TextType";
 
-//============================================================
-// Component
-//============================================================
 export default function MyDetails({ name, Track, description_One }) {
-  // Dark Mode
-  const { darkMode } = useContext(DarkMode);
+  // Get Dark Mode Context
+  const { darkMode } = useContext(ContextDarkMode);
 
-  // Translation
+  // Get Translation
   const { t } = useTranslation();
 
-  // Styles
-  const containerStyle = "flex flex-col gap-4";
+  // My Details Styles
+  const myDetailsStyles = {
+    container: "flex flex-col gap-4",
 
-  const titleStyle = `
-    text-2xl
-    font-semibold
-    capitalize
-    duration-1500
-    sm:text-4xl
-    md:text-[30px]
-    lg:text-[35px]
-    xl:text-5xl
-  `;
+    title: `
+      text-3xl
+      sm:text-4xl
+      md:text-[30px]
+      lg:text-[35px]
+      xl:text-5xl
+      font-semibold
+      font-Jost
+      capitalize
+      duration-1500
+    `,
 
-  const trackTitleStyle = `
-  xl:text-5xl
-  lg:text-[35px]
-  md:text-[32px]
-  sm:text-4xl
-    text-2xl
-    font-semibold
-    duration-1500
-  `;
+    trackTitle: `
+      text-3xl
+      sm:text-4xl
+      md:text-[32px]
+      lg:text-[35px]
+      xl:text-5xl
+      font-semibold
+      font-Lobster
+      duration-1500
+    `,
 
-  const descriptionStyle = `
-  lg:text-[20px]
-  sm:text-[16.5px]
-    text-[16.5px]
-    duration-1500
-    ${darkMode ? "text-black/85" : "text-white/75"}
-  `;
+    track: `
+      description
+      text-3xl
+      sm:text-4xl
+      md:text-[34px]
+      lg:text-[36px]
+      xl:text-[44px]
+      font-semibold
+      capitalize
+      duration-1500
+    `,
 
-  const descriptionMotionStyle = `
-    description
-    xl:text-[44px]
-    lg:text-[36px]
-    md:text-[34px]
-    sm:text-4xl
-    text-3xl
-    font-semibold
-    capitalize
-    duration-1500
-  `;
+    description: `
+      text-[16.5px]
+      duration-1500
+      sm:text-[16.5px]
+      lg:text-[20px]
+      ${darkMode ? "text-black/85" : "text-white/75"}
+    `,
+  };
 
   return (
-    // My Details Component
-    <div className={containerStyle}>
+    <div className={myDetailsStyles.container}>
       {/* Main Details */}
       <motion.div
-        initial={{
-          opacity: 0,
-          y: 20,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
         transition={{
           duration: 3.5,
           delay: 1,
@@ -97,30 +81,26 @@ export default function MyDetails({ name, Track, description_One }) {
         }}
       >
         {/* Name */}
-        <h1 className={titleStyle}>{t(`Hi, I'm ${name}`.toLowerCase())}</h1>
+        <h1 className={myDetailsStyles.title}>
+          {t(`Hi, I'm ${name}`.toLowerCase())}
+        </h1>
 
-        {/* /////////////////////////////////////////////////////////// */}
-        {/* /////////////////////////////////////////////////////////// */}
+        {/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+        {/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
 
         {/* Track */}
-        <div className="flex items-end gap-2 mt-1">
+        <div className="mt-1 flex items-end gap-2">
           {/* Track Title */}
-          <h1 className={trackTitleStyle}>{t("I'm a")}</h1>
-
-          {/* /////////////////////////////////////////////////////////// */}
-          {/* /////////////////////////////////////////////////////////// */}
+          <h1 className={myDetailsStyles.trackTitle}>{t("I'm a")}</h1>
 
           {/* Animated Track */}
           <motion.h1
-            // الحاله الابتدائيه
             initial={{ opacity: 0 }}
-            // الحاله النهائيه
-            animate={{ opacity: 2 }}
-            // خاصيه عادى
+            animate={{ opacity: 1 }}
             transition={{ duration: 1 }}
-            className={descriptionMotionStyle}
+            className={myDetailsStyles.track}
           >
-            {/* Text Type Component */}
+            {/* Text Type */}
             <TextType
               text={[t(Track.toLowerCase())]}
               loop={false}
@@ -135,25 +115,20 @@ export default function MyDetails({ name, Track, description_One }) {
         </div>
       </motion.div>
 
-      {/* ////////////////////////////////////////////////////////////////////////// */}
-      {/* ////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////////// */}
 
       {/* Description */}
       <motion.p
-        initial={{
-          opacity: 0,
-          y: 20,
-        }}
-        animate={{
-          opacity: 15,
-          y: 0,
-        }}
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
         transition={{
           duration: 5,
           delay: 1.3,
           ease: [0.22, 1, 0.36, 1],
         }}
-        className={descriptionStyle}
+        className={myDetailsStyles.description}
       >
         {t(description_One.toLowerCase())}.
       </motion.p>

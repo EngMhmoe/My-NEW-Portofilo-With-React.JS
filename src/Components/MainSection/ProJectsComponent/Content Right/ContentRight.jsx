@@ -1,11 +1,11 @@
-//============================================================
-// Components
-//============================================================
-import CardProjects from "./CardProjects";
+// Import Components
+import CardProjects from "./Card Projects/CardProjects";
 
-//============================================================
-// Component
-//============================================================
 export default function ContentRight() {
-  return <CardProjects />;
+  return (
+    <>
+      {/* Card Projects */}
+      <CardProjects />
+    </>
+  );
 }

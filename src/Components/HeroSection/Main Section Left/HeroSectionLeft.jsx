@@ -1,62 +1,58 @@
-//============================================================
-// Data
-//============================================================
+// Import Data
 import { myPerson } from "../../../Data/HerSection Component/myPerson";
 
-//============================================================
-// Components
-//============================================================
+// Import UI Components
 import MyImage from "./MyImage";
 import Available from "./Available";
 import MyDetails from "./MyDetails";
-import My_Links_SoshaleMedia from "./My_Links_SoshaleMedia";
+import SocialMediaLinks from "./SocialMediaLinks";
 import DownloadCV from "./DownloadCV";
 
-//============================================================
-// Component
-//============================================================
 export default function MainSectionLeft() {
-  // Styles
-  const containerStyle = "flex flex-col gap-8";
+  // Main Section Left Styles
+  const mainSectionLeftStyles = {
+    container: "flex flex-col gap-8",
 
-  const socialMediaStyle = `
-    SoshaleMedia
-    flex
-    flex-wrap
-    flex-row
-    gap-15
-    items-center
-  `;
+    socialMedia: `
+      SoshaleMedia
+      flex flex-wrap flex-row
+      gap-15
+      items-center
+    `,
+  };
 
   return (
-    <div className={containerStyle}>
-      {/* My Image Component */}
-      <MyImage {...myPerson} />
+    <div className={mainSectionLeftStyles.container}>
+      {/* My Image => OK */}
+      <MyImage Image={myPerson.img} />
 
-      {/* /////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* Available For Work Component */}
-      <Available {...myPerson} />
+      {/* Available For Work => OK */}
+      <Available Available={myPerson.Available} />
 
-      {/* /////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* My Details Component */}
+      {/* My Details => OK */}
       <MyDetails {...myPerson} />
 
-      {/* /////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* Social Media Section */}
-      <div className={socialMediaStyle}>
-        {/* Social Media Links Component */}
-        <My_Links_SoshaleMedia />
+      {/* Social Media Section => OK */}
+      <div className={mainSectionLeftStyles.socialMedia}>
+        {/* Social Media Links */}
+        <SocialMediaLinks />
 
-        {/* //////////////////////////////////////////////// */}
-        {/* //////////////////////////////////////////////// */}
+        {/* +++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+        {/* +++++++++++++++++++++++++++++++++++++++++++++++++++ */}
 
-        {/* Download CV Component */}
+        {/* Download CV */}
         <DownloadCV />
       </div>
     </div>

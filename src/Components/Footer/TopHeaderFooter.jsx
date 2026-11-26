@@ -1,131 +1,87 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Motion
-// ============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Context
+import DarkMode from "../../context/ContextDarkMode";
 
-// ============================================================
-// Translation
-// ============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-// ============================================================
-// Component
-// ============================================================
 export default function TopHeaderFooter() {
-  // ============================================================
   // Dark Mode
-  // ============================================================
-  const { darkMode } = useContext(Mohamed);
+  const { darkMode } = useContext(DarkMode);
 
-  // ============================================================
   // Translation
-  // ============================================================
   const { t } = useTranslation();
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const containerStyle = `
-    flex
-    md:flex-nowrap
-    flex-wrap
-    items-center
-    justify-center
-    lg:justify-between
-    border-b
-    border-red-500/20
-    px-6
-    py-4
-    gap-y-5
-  `;
+  // Top Header Footer Styles
+  const topHeaderFooterStyles = {
+    container: `
+      flex
+      md:flex-nowrap
+      flex-wrap
+      items-center
+      justify-center
+      lg:justify-between
+      border-b
+      border-red-400/15
+      px-6
+      py-4
+      gap-y-5
+    `,
 
-  const titleStyle = `
-    me-12
-    sm:text-3xl
-    capitalize
-    text-2xl
-    sm:mx-0
-    m-auto
-    font-bold
-  `;
+    title: `
+      me-12
+      font-bold
+      font-Lobster
+      sm:text-3xl
+      text-2xl
+      capitalize
+      sm:mx-0
+      m-auto
+    `,
 
-  const connectTextStyle = darkMode ? "text-red-500" : "text-[#fd8ea6]";
+    connectText: darkMode ? "text-red-400" : "text-[#fd8ea6]",
+  };
 
-  // ============================================================
-  // Render
-  // ============================================================
   return (
-    <div className={containerStyle}>
-      {/* ======================================================
-          Social Media Heading
-      ====================================================== */}
+    <div className={topHeaderFooterStyles.container}>
+      {/* Social Media Heading => OK */}
       <motion.div
-        className={titleStyle}
-        // ====================================================
-        // Refresh Animation Only
-        // ====================================================
-        initial={{
-          opacity: 0,
-          x: -50,
-        }}
-        animate={{
-          opacity: 1,
-          x: 0,
-        }}
-        transition={{
-          duration: 1.3,
-          ease: "easeOut",
-        }}
+        style={{ letterSpacing: "2.5px", wordSpacing: "2px" }}
+        className={topHeaderFooterStyles.title}
+        initial={{ opacity: 0, x: -50 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1.3, ease: "easeOut" }}
       >
         <span>
-          {t("let's")} <span className={connectTextStyle}>{t("connect")}</span>{" "}
+          {t("let's")}{" "}
+          <span className={topHeaderFooterStyles.connectText}>
+            {t("connect")}
+          </span>{" "}
           {t("on social networks")}:
         </span>
       </motion.div>
 
-      {/* /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* ======================================================
-          Social Media
-      ====================================================== */}
+      {/* Social Media Links => OK */}
       <div dir="ltr" className="social-container">
-        {/* ====================================================
-            Facebook
-        ==================================================== */}
+        {/* Facebook => OK */}
         <motion.a
           href="https://www.facebook.com/mhmd.lwany.40398"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Facebook"
           className="social-card card-facebook"
-          // ==================================================
-          // Refresh Animation Only
-          // ==================================================
-          initial={{
-            opacity: 0,
-            scale: 0.6,
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1,
-          }}
-          transition={{
-            duration: 1.4,
-            delay: 0.2,
-            ease: "easeOut",
-          }}
+          initial={{ opacity: 0, scale: 0.6 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.4, delay: 0.2, ease: "easeOut" }}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -137,9 +93,10 @@ export default function TopHeaderFooter() {
           </svg>
         </motion.a>
 
-        {/* ====================================================
-            WhatsApp
-        ==================================================== */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+
+        {/* WhatsApp => OK */}
         <motion.a
           href="https://wa.me/201017039942?text=مرحبا أريد التواصل معك"
           target="_blank"
@@ -148,22 +105,9 @@ export default function TopHeaderFooter() {
           className={`social-card ${
             darkMode ? "card-whatsapp-dark" : "card-whatsapp"
           }`}
-          // ==================================================
-          // Refresh Animation Only
-          // ==================================================
-          initial={{
-            opacity: 0,
-            scale: 0.6,
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1,
-          }}
-          transition={{
-            duration: 1.4,
-            delay: 0.35,
-            ease: "easeOut",
-          }}
+          initial={{ opacity: 0, scale: 0.6 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.4, delay: 0.35, ease: "easeOut" }}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -174,31 +118,19 @@ export default function TopHeaderFooter() {
           </svg>
         </motion.a>
 
-        {/* ====================================================
-            LinkedIn
-        ==================================================== */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+
+        {/* LinkedIn => OK */}
         <motion.a
           href="https://www.linkedin.com/in/mohamed-elwani-574742379/?originalSubdomain=eg"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
           className="social-card card-linkedin"
-          // ==================================================
-          // Refresh Animation Only
-          // ==================================================
-          initial={{
-            opacity: 0,
-            scale: 0.6,
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1,
-          }}
-          transition={{
-            duration: 1.4,
-            delay: 0.5,
-            ease: "easeOut",
-          }}
+          initial={{ opacity: 0, scale: 0.6 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.4, delay: 0.5, ease: "easeOut" }}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -210,31 +142,19 @@ export default function TopHeaderFooter() {
           </svg>
         </motion.a>
 
-        {/* ====================================================
-            GitHub
-        ==================================================== */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+        {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+
+        {/* GitHub => OK */}
         <motion.a
           href="https://github.com/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
           className="social-card card-github"
-          // ==================================================
-          // Refresh Animation Only
-          // ==================================================
-          initial={{
-            opacity: 0,
-            scale: 0.6,
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1,
-          }}
-          transition={{
-            duration: 1.4,
-            delay: 0.65,
-            ease: "easeOut",
-          }}
+          initial={{ opacity: 0, scale: 0.6 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.4, delay: 0.65, ease: "easeOut" }}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"

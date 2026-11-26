@@ -1,43 +1,20 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Context Provider
-// ============================================================
+// Import Context Provider
 import ContextProjectsData from "../context/ContextProjectsData";
 
-// ============================================================
-// Hook
-// ============================================================
+
 export default function useProjects() {
-  // ============================================================
-  // Context Provider
-  // ============================================================
-  const { Projects_Data, setCopyProjectsData } =
-    useContext(ContextProjectsData);
+  // Get Projects Context
+  const { Projects_Data, setCopyProjectsData } = useContext(ContextProjectsData);
 
-
-  //////////////////////////////////////////////////////////////////////////////////////////////////////
-  //////////////////////////////////////////////////////////////////////////////////////////////////////
-
-
-  // ============================================================
-  // All Projects
-  // ============================================================
+  // All Projects Handler
   function AllProjects() {
     setCopyProjectsData(Projects_Data);
   }
 
-
-  //////////////////////////////////////////////////////////////////////////////////////////////////////
-  //////////////////////////////////////////////////////////////////////////////////////////////////////
-
-
-  // ============================================================
-  // Function Filters Projects
-  // ============================================================
+  // Filter Projects Handler
   function FilterProjects(NameCardProject) {
     const filterProjects = Projects_Data.filter((project) => {
       return project.nameCard === NameCardProject;
@@ -46,10 +23,7 @@ export default function useProjects() {
     setCopyProjectsData(filterProjects);
   }
 
-
-  // ============================================================
   // Return
-  // ============================================================
   return {
     AllProjects,
     FilterProjects,

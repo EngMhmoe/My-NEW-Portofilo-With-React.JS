@@ -1,53 +1,47 @@
-//============================================================
-// React
-//============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-//============================================================
-// Styles
-//============================================================
+// Import Styles
 import "../../styles/header.css";
 
-//============================================================
-// Components
-//============================================================
-import LinksANDIconDarkMode from "./LinksANDIconDarkMode";
+// Import UI Components
+import HeaderContent from "./Header Content/HeaderContent";
 
-//============================================================
-// Context
-//============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Dark Mode Context
+import ContextDarkMode from "../../context/ContextDarkMode";
 
-//============================================================
-// Material UI
-//============================================================
+// Import Material UI Components
 import Box from "@mui/material/Box";
 import Toolbar from "@mui/material/Toolbar";
 
 export default function Header() {
-  //==========================================================
-  // Dark Mode
-  //==========================================================
-  const { darkMode } = useContext(Mohamed);
+  // Get Dark Mode Context
+  const { darkMode } = useContext(ContextDarkMode);
 
-  //==========================================================
-  // Styles
-  //==========================================================
-  const toolbarClasses = `
-    flex flex-row-reverse items-center justify-center
-    ${darkMode ? "bg-white" : "bg-[#090909]"}
-  `;
+  // Header Styles
+  const headerStyles = {
+    container: `
+      ${darkMode ? "shadow-2xl shadow-red-500/40" : "shadow-2xl shadow-red-400/20"}
+      overflow-hidden
+    `,
 
-  const toolbarStyle = darkMode ? {} : { boxShadow: "2px 2px 5px black" };
+    toolbar: `
+      flex flex-row-reverse items-center justify-center
+      ${darkMode ? "bg-white" : "bg-[#090909]"}
+    `,
+
+    toolbarInline: darkMode ? {} : { boxShadow: "2px 2px 5px black" },
+  };
 
   return (
     <Box sx={{ flexGrow: 1 }}>
-      <div
-        className={`${darkMode ? "shadow-lg shadow-black/15 overflow-hidden" : "shadow-lg shadow-white/10 overflow-hidden"}`}
-      >
-        <Toolbar className={toolbarClasses} style={toolbarStyle}>
-          {/* Dark Mode + Links */}
-          <LinksANDIconDarkMode />
+      <div className={headerStyles.container}>
+        <Toolbar
+          className={headerStyles.toolbar}
+          style={headerStyles.toolbarInline}
+        >
+          {/* Dark Mode + Navigation Links */}
+          <HeaderContent />
         </Toolbar>
       </div>
     </Box>

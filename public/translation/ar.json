@@ -29,11 +29,11 @@
 "=================================================================== Her Section ==< OK > ===================================================================": "Start Step 2",
 
     "open to work": "متاح للعمل",
-    "front-end developer | react.js": "مطور واجهات أمامية | React.js",
-    "i build modern, responsive, and user-friendly web interfaces with react.js, focusing on clean code, performance, and delivering seamless user experiences": "أقوم ببناء واجهات ويب حديثة ومتجاوبة وسهلة الاستخدام باستخدام React.js، مع التركيز على كتابة كود نظيف، وتحسين الأداء، وتقديم تجارب مستخدم سلسة",
+    "front-end | react-ts": "مطور واجهات أمامية | React-ts",
+    "i build modern, responsive, and user-friendly web applications using react-js and typescript, with a focus on clean code, performance, and seamless user experiences": "أقوم ببناء تطبيقات ويب حديثة ومتجاوبة وسهلة الاستخدام باستخدام React.js وTypeScript، مع التركيز على كتابة كود نظيف، وتحسين الأداء، وتقديم تجارب مستخدم سلسة",
 
     "hi, i'm mohamed": "مرحبًا، أنا محمد",
-    "i'm a": "أنا",
+    "I'm a": "أنا",
 
     "facebook": "فيسبوك",
     "linkedin": "لينكدإن",
@@ -82,20 +82,20 @@
     "get to know me and my journey as a front-end developer, specializing in react.js and building modern, responsive, and user-friendly web interfaces": "تعرّف عليّ وعلى رحلتي كمطور واجهات أمامية، متخصص في React.js وبناء واجهات ويب حديثة ومتجاوبة وسهلة الاستخدام",
 
     "who i am": "من أنا",
-    "i'm a front-end developer specializing in react.js, passionate about building modern, responsive, and user-friendly web interfaces": "أنا مطور واجهات أمامية متخصص في React.js، وشغوف ببناء واجهات ويب حديثة ومتجاوبة وسهلة الاستخدام",
+    "i'm a front-end developer specializing in react.js & react.ts, passionate about building modern, responsive, and user-friendly web interfaces": "أنا مطور واجهات أمامية متخصص في React.js وReact.ts، وشغوف ببناء واجهات ويب حديثة ومتجاوبة وسهلة الاستخدام",
 
     "education": "التعليم",
     "bachelor's degree in information technology, with a strong foundation in software development and web technologies": "حاصل على درجة البكالوريوس في تكنولوجيا المعلومات، مع أساس قوي في تطوير البرمجيات وتقنيات الويب",
 
     "experience": "الخبرة",
-    "hands-on experience in front-end development, building responsive web site using react.js and modern web technologies": "خبرة عملية في تطوير الواجهات الأمامية، وبناء مواقع ويب متجاوبة باستخدام React.js وتقنيات الويب الحديثة",
+    "hands-on experience in front-end development, building responsive web site using react.js & react.ts and modern web technologies": "خبرة عملية في تطوير واجهات المستخدم الأمامية، وبناء مواقع ويب متجاوبة باستخدام React.js وReact.ts وتقنيات الويب الحديثة",
 
     "passion": "الشغف",
     "i enjoy turning ideas into interactive digital experiences and continuously improving my skills through real-world projects": "أستمتع بتحويل الأفكار إلى تجارب رقمية تفاعلية، وأحرص باستمرار على تطوير مهاراتي من خلال المشاريع الواقعية",
 
     "I'm": "أنا",
     "mohammed alwani": "محمد علواني",
-    "a Front-End Developer specializing in React.js. I build modern, responsive, and high-performance web applications with a focus on clean code, user-friendly interfaces, and seamless user experiences. I use modern web technologies to turn ideas into practical and engaging digital solutions": "مطور واجهات أمامية متخصص في React.js. أقوم ببناء تطبيقات ويب حديثة ومتجاوبة وعالية الأداء، مع التركيز على كتابة كود نظيف، وواجهات سهلة الاستخدام، وتجارب مستخدم سلسة. أستخدم تقنيات الويب الحديثة لتحويل الأفكار إلى حلول رقمية عملية وتفاعلية",
+    "A Front-End Developer specializing in React.JS & React.TS. I build modern, responsive, and high-performance web applications with a focus on clean code, user-friendly interfaces, and seamless user experiences. I use modern web technologies to turn ideas into practical and engaging digital solutions": "مطور واجهات أمامية متخصص في React.js وReact.ts. أقوم ببناء تطبيقات ويب حديثة ومتجاوبة وعالية الأداء، مع التركيز على كتابة كود نظيف، وواجهات سهلة الاستخدام، وتجارب مستخدم سلسة. أستخدم تقنيات الويب الحديثة لتحويل الأفكار إلى حلول رقمية عملية وتفاعلية",
 
 "=================================================================== About ME ===================================================================": "End Step 4",
 
@@ -118,38 +118,32 @@
     "i provide modern front-end development services focused on building responsive, user-friendly, and high-performance web experiences": "أقدّم خدمات تطوير واجهات أمامية حديثة تركز على بناء تجارب ويب متجاوبة وسهلة الاستخدام وعالية الأداء",
 
     "frontend development": "تطوير الواجهات الأمامية",
-    "building modern, responsive, and high-performance user interfaces using react.js and modern web technologies": "بناء واجهات مستخدم حديثة ومتجاوبة وعالية الأداء باستخدام React.js وتقنيات الويب الحديثة",
-    "html / css": "HTML / CSS",
-    "javascript": "JavaScript",
+    "building modern, responsive, and high-performance user interfaces using react.js, typescript, and modern front-end technologies": "بناء واجهات مستخدم حديثة ومتجاوبة وعالية الأداء باستخدام React.js وTypeScript وتقنيات الواجهات الأمامية الحديثة",
 
     "web application development": "تطوير تطبيقات الويب",
-    "building modern and scalable web applications using react.js, apis, and modern front-end technologies": "بناء تطبيقات ويب حديثة وقابلة للتوسع باستخدام React.js وواجهات API وتقنيات الواجهات الأمامية الحديثة",
-    "api integration": "تكامل واجهات API",
-    "strapi": "Strapi",
+    "developing scalable and interactive web applications with reusable react components, typescript, and api integration": "تطوير تطبيقات ويب قابلة للتوسع وتفاعلية باستخدام مكونات React قابلة لإعادة الاستخدام وTypeScript والتكامل مع واجهات برمجة التطبيقات (APIs).",
+    "rest api integration": "التكامل مع واجهات برمجة التطبيقات",
 
     "responsive web design": "تصميم ويب متجاوب",
-    "creating responsive websites that provide a consistent and user-friendly experience across all devices and screen sizes": "إنشاء مواقع ويب متجاوبة توفر تجربة متناسقة وسهلة الاستخدام على جميع الأجهزة وأحجام الشاشات",
-    "tailwind css": "Tailwind CSS",
-    "bootstrap": "Bootstrap",
-    "mobile first": "Mobile First",
+    "creating responsive and accessible interfaces that deliver consistent user experiences across different devices and screen sizes": "إنشاء واجهات مستخدم متجاوبة وسهلة الوصول، توفر تجارب مستخدم متناسقة عبر مختلف الأجهزة وأحجام الشاشات.",
+    "mobile first": "البدء بتصميم الهواتف المحمولة أولًا",
 
     "landing pages": "الصفحات التعريفية",
-    "creating professional and engaging landing pages to showcase products, services, and business ideas": "إنشاء صفحات تعريفية احترافية وجذابة لعرض المنتجات والخدمات والأفكار التجارية",
-    "modern design": "تصميم عصري",
-    "fast loading": "تحميل سريع",
-    "responsive": "متجاوب",
+    "designing and developing professional, engaging, and conversion-focused landing pages for products, services, and businesses": "تصميم وتطوير صفحات هبوط احترافية وجذابة تركز على زيادة معدلات التحويل للمنتجات والخدمات والأنشطة التجارية.",
+    "modern ui design": "تصميم واجهات مستخدم عصرية",
+    "responsive layout": "تخطيط متجاوب",
 
     "design to code": "تحويل التصميم إلى كود",
-    "converting figma designs into accurate, responsive, and maintainable html, css, and react.js interfaces": "تحويل تصاميم Figma إلى واجهات HTML وCSS وReact.js دقيقة ومتجاوبة وسهلة الصيانة",
-    "figma to code": "تحويل Figma إلى كود",
-    "responsive ui": "واجهة مستخدم متجاوبة",
-    "clean code": "كود نظيف",
+    "transforming figma designs into pixel-perfect, responsive, and maintainable interfaces using modern front-end technologies": "تحويل تصميمات Figma إلى واجهات مستخدم مطابقة للتصميم بدقة، ومتجاوبة، وسهلة الصيانة، باستخدام تقنيات الواجهات الأمامية الحديثة.",
+    "figma to code": "تحويل تصميمات فيجما إلى كود",
+    "clean & maintainable code": "كود نظيف وسهل الصيانة",
+    "react components": "مكونات ريأكت",
 
     "interactive ui": "واجهات مستخدم تفاعلية",
-    "adding smooth animations and interactive elements to create engaging and dynamic user experiences": "إضافة حركات سلسة وعناصر تفاعلية لإنشاء تجارب مستخدم جذابة وديناميكية",
-    "smooth animations": "حركات سلسة",
-    "micro interactions": "تفاعلات دقيقة",
-    "interactive elements": "عناصر تفاعلية",
+    "creating engaging user interfaces with smooth animations, interactive components, and intuitive user experiences": "إنشاء واجهات مستخدم جذابة تتضمن حركات سلسة ومكونات تفاعلية وتجارب استخدام سهلة وبديهية.",
+    "motion animations": "الحركات والرسوم المتحركة",
+    "interactive components": "مكونات تفاعلية",
+    "micro interactions": "التفاعلات الدقيقة",
 
 "=================================================================== Serves ME ===================================================================": "End Step 5",
 
@@ -173,12 +167,16 @@
 
     "proficiency": "مستوى الإتقان",
 
-    "building dynamic and reusable web interfaces using react.js, hooks, components, and modern development patterns": "بناء واجهات ويب ديناميكية وقابلة لإعادة الاستخدام باستخدام React.js والـHooks والمكونات وأنماط التطوير الحديثة",
-    "writing clean and maintainable javascript using modern es6+ features to build interactive web applications": "كتابة JavaScript نظيف وسهل الصيانة باستخدام ميزات ES6+ الحديثة لبناء تطبيقات ويب تفاعلية",
     "building semantic, structured, and responsive web interfaces using modern html5 and css3": "بناء واجهات ويب منظمة ودلالية ومتجاوبة باستخدام HTML5 وCSS3 الحديثتين",
+    "building responsive and consistent user interfaces using bootstrap components, utility classes, and its grid system": "بناء واجهات مستخدم متجاوبة ومتناسقة باستخدام مكونات Bootstrap والفئات المساعدة ونظام الشبكات الخاص به.",
     "creating modern and responsive user interfaces using a utility-first css approach": "إنشاء واجهات مستخدم حديثة ومتجاوبة باستخدام منهجية Utility-First في CSS",
+    "writing clean and maintainable javascript using modern es6+ features to build interactive web applications": "كتابة JavaScript نظيف وسهل الصيانة باستخدام ميزات ES6+ الحديثة لبناء تطبيقات ويب تفاعلية",
+    "writing type-safe and maintainable code using typescript, static typing, and modern javascript features": "كتابة كود آمن من حيث الأنواع (Type-Safe) وسهل الصيانة باستخدام TypeScript ونظام الكتابة الثابتة (Static Typing) وميزات JavaScript الحديثة.",
+    "building dynamic and reusable web interfaces using react.js, typescript, tsx, hooks, components, and modern development patterns": "بناء واجهات ويب ديناميكية وقابلة لإعادة الاستخدام باستخدام React.js وTypeScript وTSX والـ Hooks والـ Components وأنماط التطوير الحديثة.",
     "integrating apis to fetch, manage, and display dynamic data in modern web applications": "دمج واجهات API لجلب وإدارة وعرض البيانات الديناميكية في تطبيقات الويب الحديثة",
     "using strapi as a headless cms to manage content and provide api-driven data for web applications": "استخدام Strapi كنظام إدارة محتوى Headless لإدارة المحتوى وتوفير البيانات من خلال واجهات API لتطبيقات الويب",
+    "learning nestjs fundamentals and exploring how to build scalable and maintainable server-side applications": "تعلُّم أساسيات NestJS واستكشاف كيفية بناء تطبيقات من جانب الخادم (Server-Side) قابلة للتوسع وسهلة الصيانة.",
+
 
     "development tools": "أدوات التطوير",
     "tools and technologies i use to build, manage, and deliver modern web site": "الأدوات والتقنيات التي أستخدمها لبناء وإدارة وتقديم مواقع ويب حديثة",
@@ -189,26 +187,35 @@
     "design": "التصميم",
     "package manager": "مدير الحزم",
 
+
     "tech stack & tools & libraries": "التقنيات والأدوات والمكتبات",
     "technologies and libraries i use to build modern web site": "التقنيات والمكتبات التي أستخدمها لبناء مواقع ويب حديثة",
 
+
     "front-end": "الواجهة الأمامية",
     "responsive design": "التصميم المتجاوب",
+
     "react & state management": "React وإدارة الحالة",
     "context api": "واجهة برمجة التطبيقات للسياق",
-    "api & data": "واجهات API والبيانات",
+    "state management": "إدارة الحالة",
+    "react router dom": "إدارة التنقل بين الصفحات",
+    "component-based architecture": "معمارية قائمة على المكونات",
+
+    "apis & back-end integration": "واجهات API والتكامل مع الـ Back-End",
     "rest apis": "واجهات REST API",
-    "fetch api": "واجهة Fetch API",
-    "ui & icons": "واجهة المستخدم والأيقونات",
-    "material ui": "واجهة المستخدم Material",
+    "fetch apis": "واجهة Fetch API",
+    "authentication": "المصادقة والتحقق من الهوية",
+    "json": "تنسيق تبادل البيانات",
+
+    "ui, animation & interaction": "واجهات المستخدم والحركات والتفاعلات",
+    "material ui (mui)": "واجهة المستخدم Material",
     "material icons": "أيقونات Material",
     "tw elements": "عناصر TW",
     "react icons": "أيقونات React",
-    "google fonts": "خطوط Google",
-    "animation & interaction": "الحركة والتفاعل",
-    "utilities": "الأدوات المساعدة",
-    "regex": "التعبيرات النمطية",
-    "uuid": "المعرّف الفريد العام",
+    "multi-language (i18next)": "دعم تعدد اللغات (i18next)",
+    "dark mode implementation": "تنفيذ الوضع الداكن (Dark Mode)",
+
+    "forms & hosting": "النماذج والاستضافة",
 
     "clean code, modern interfaces, seamless experiences": "كود نظيف، واجهات حديثة، وتجارب سلسة",
 
@@ -256,7 +263,7 @@
 
 "Higher Technological Institute – Beni Suef": "المعهد التكنولوجي العالي – بني سويف",
 
-"July 2024": "يوليو 2024",
+"March 2023 - May 2023": "مارس 2023 - مايو 2023",
 
 "Certificate confirming completion of a Front-End Development program covering HTML5, CSS3, Bootstrap, JavaScript, and jQuery. The program provided practical experience in building responsive user interfaces, applying UI/UX principles, improving code quality, and organizing projects using Git.": "شهادة تؤكد إتمام برنامج تطوير الواجهات الأمامية الذي يغطي HTML5 وCSS3 وBootstrap وJavaScript وjQuery. وقد وفر البرنامج خبرة عملية في بناء واجهات مستخدم متجاوبة، وتطبيق مبادئ UI/UX، وتحسين جودة الكود، وتنظيم المشاريع باستخدام Git.",
 
@@ -264,13 +271,21 @@
 
 "EraaSoft Academy": "أكاديمية EraaSoft",
 
-"July 2026": "يوليو 2026",
+"March 2025 - August 2025": "مارس 2025 - أغسطس 2025",
 
 "Professional 4-month Front-End React.js diploma focused on modern web development and building structured, responsive, and user-friendly web applications. The program provided practical experience with React.js, JavaScript, responsive design, API integration, component-based development, state management, routing, authentication, Strapi, and Git and GitHub.": "دبلومة مهنية لمدة 4 أشهر في تطوير الواجهات الأمامية باستخدام React.js، تركز على تطوير الويب الحديث وبناء تطبيقات ويب منظمة ومتجاوبة وسهلة الاستخدام. وقد وفر البرنامج خبرة عملية في React.js وJavaScript والتصميم المتجاوب وتكامل واجهات API وتطوير المكونات وإدارة الحالة والتوجيه والمصادقة وStrapi وGit وGitHub.",
 
 "certificate preview": "معاينة الشهادة",
 
 "preview the certificate and view its details.": "معاينة الشهادة وعرض تفاصيلها",
+
+
+"Responsive Web Design": "تصميم ويب متجاوب",
+"State Management": "إدارة حالة التصميم",
+"Routing": "التوجيه والتنقل بين الصفحات",
+"Authentication": "المصادقة والتحقق من الهوية",
+"REST APIs": "واجهات برمجة التطبيقات لنقل البيانات",
+"UI/UX": "تصميم واجهات وتجربة المستخدم",
 
 "=================================================================== certifications ME ===================================================================": "End Step 7",
 
@@ -288,65 +303,130 @@
 
     "featured work": "أبرز الأعمال",
 
+
     "projects i've": "المشاريع التي قمت",
     "built": "ببنائها",
     "explore the web applications and websites i've built using react.js, modern technologies, and a focus on performance and user experience": "استكشف تطبيقات الويب والمواقع التي قمت ببنائها باستخدام React.js والتقنيات الحديثة، مع التركيز على الأداء وتجربة المستخدم",
 
+
+
     "all projects": "جميع المشاريع",
-
-    "Control Panel Dashboard": "لوحة تحكم إدارية",
-    "A modern and responsive admin dashboard built with HTML5 and CSS3, featuring a clean sidebar navigation, statistics cards, product management tables, data visualization, and multiple organized dashboard pages.": "واجهة لوحة تحكم إدارية متجاوبة، تم بناؤها باستخدام HTML5 وCSS3، وتتميز بتخطيط منظم وأقسام محتوى مرتبة وواجهة مستخدم نظيفة",    "Dashboard": "لوحة تحكم",
-
-    "Adidas Product Landing Page": "صفحة هبوط لمنتج Adidas",
-    "A modern and responsive Adidas product landing page built with HTML5 and CSS3, featuring a clean navigation bar, product-focused hero section, bold typography, and a dynamic gradient background design.": "صفحة هبوط حديثة ومتجاوبة لمنتج من Adidas، تم بناؤها باستخدام HTML5 وCSS3، وتتميز بشريط تنقل أنيق وقسم رئيسي يركز على المنتج وخطوط واضحة وتصميم خلفية متدرج وديناميكي",
-    "Landing Page": "صفحة هبوط",
-
-    "Programming Learning Platform": "منصة تعليم البرمجة",
-    "A modern programming learning platform designed to help beginners start their development journey through structured learning paths, covering programming fundamentals, front-end development, web technologies, and back-end development.": "منصة حديثة لتعلم البرمجة، مصممة لمساعدة المبتدئين على بدء رحلتهم في تطوير البرمجيات من خلال مسارات تعليمية منظمة تغطي أساسيات البرمجة وتطوير الواجهات الأمامية وتقنيات الويب وتطوير الواجهات الخلفية.",
+    
+    
+    "2023": "٢٠٢٣",
+    "2024": "٢٠٢٤",
+    "2025": "٢٠٢٥",
+    "2026": "٢٠٢٦",
+    
+    
+    "Personal Portfolio": "الموقع الشخصي",
+    "A professional portfolio website built with React.js to showcase my skills, projects, services, and experience as a Front-End Developer, featuring a modern, responsive, and user-friendly design": "موقع Portfolio احترافي تم تطويره باستخدام React.js لعرض مهاراتي ومشاريعي وخدماتي وخبراتي كمطور Front-End، ويتميز بتصميم عصري ومتجاوب وسهل الاستخدام.",
+    "Portfolio": "موقع شخصي",
+    
+    
+    "Travel Booking": "حجز الرحلات",
+    "Triply – Travel Booking": "Triply – منصة حجز الرحلات",
+    "Triply is a responsive travel booking platform built with React.js and Strapi, allowing users to explore tours, hotels, restaurants, destinations, and travel services through an interactive interface with authentication and multilingual support": "Triply هي منصة متجاوبة لحجز الرحلات، تم تطويرها باستخدام React.js وStrapi، وتتيح للمستخدمين استكشاف الجولات السياحية والفنادق والمطاعم والوجهات السياحية والخدمات المتعلقة بالسفر من خلال واجهة تفاعلية تدعم المصادقة وتعدد اللغات.",
+    
+    
+    "Programming Learning": "منصة تعليم البرمجة",
+    "A modern programming learning platform designed to help beginners develop their coding skills through structured learning paths covering programming fundamentals, front-end development, web technologies, and back-end development": "منصة تعليمية حديثة لتعلم البرمجة، مصممة لمساعدة المبتدئين على تطوير مهاراتهم البرمجية من خلال مسارات تعليمية منظمة تغطي أساسيات البرمجة وتطوير الواجهات الأمامية وتقنيات الويب وتطوير الواجهات الخلفية.",
     "Education": "تعليم",
-
-    "YouTube Clone": "نسخة من يوتيوب",
-    "A responsive YouTube clone built with HTML5, CSS3, Bootstrap 5, and Font Awesome. The project recreates the YouTube experience with a dark theme, responsive layout, video cards, watch pages, channels, subscriptions, history, library, and other supporting pages.": "نسخة متجاوبة من يوتيوب، تم بناؤها باستخدام HTML5 وCSS3 وBootstrap 5 وFont Awesome. يحاكي المشروع تجربة يوتيوب من خلال تصميم داكن وتخطيط متجاوب وبطاقات الفيديو وصفحات المشاهدة والقنوات والاشتراكات وسجل المشاهدة والمكتبة وغيرها من الصفحات المساندة.",
-    "Website": "موقع ويب",
-
-    "Tic-Tac-Toe Game": "لعبة إكس أو",
-    "An interactive Tic-Tac-Toe game built with JavaScript, implementing game logic, player interactions, and dynamic interface updates": "لعبة إكس أو تفاعلية تم بناؤها باستخدام JavaScript، وتتضمن منطق اللعبة وتفاعلات اللاعبين والتحديثات الديناميكية للواجهة",
-    "Game": "لعبة",
-
-    "Reaction Rush": "سباق رد الفعل",
-    "A reaction speed game that challenges players to click targets as quickly as possible. The game features progressive levels, faster target appearances, smaller targets, and dynamic difficulty to test and improve reaction speed.": "لعبة لاختبار سرعة رد الفعل، تتحدى اللاعبين للنقر على الأهداف بأسرع وقت ممكن. تتميز اللعبة بمستويات متدرجة، وظهور أسرع للأهداف، وأهداف أصغر، ومستوى صعوبة ديناميكي لاختبار وتحسين سرعة رد الفعل.",
-
-    "Fatora System": "نظام الفواتير",
-    "A professional fatora management system built with JavaScript, featuring product management, CRUD operations, live search, data persistence, validation, statistics, and a responsive user-friendly interface.": "نظام احترافي لإدارة الفواتير، تم بناؤه باستخدام JavaScript، ويتميز بإدارة المنتجات وعمليات CRUD والبحث المباشر وحفظ البيانات والتحقق من المدخلات والإحصائيات وواجهة مستخدم متجاوبة وسهلة الاستخدام.",
-    "System": "نظام",
-
-    "App Image Filters": "تطبيق فلاتر الصور",
-    "An interactive image filtering application built with JavaScript, allowing users to apply and adjust visual effects on images dynamically": "تطبيق تفاعلي لتحرير الصور باستخدام الفلاتر، تم بناؤه باستخدام JavaScript، ويتيح للمستخدمين تطبيق المؤثرات البصرية على الصور وتعديلها بشكل ديناميكي.",
-    "Image Editor": "محرر الصور",
-
-    "Prayer Times App": "تطبيق مواقيت الصلاة",
-    "A responsive prayer times application that displays daily prayer schedules for different countries using the AlAdhan API with a clean and user-friendly interface": "تطبيق متجاوب لمواقيت الصلاة، يعرض مواعيد الصلوات اليومية لمختلف الدول باستخدام AlAdhan API، مع واجهة مستخدم نظيفة وسهلة الاستخدام.",
-    "Prayer Times": "مواقيت الصلاة",
-
-    "Product Management System": "نظام إدارة المنتجات",
-    "A responsive product management system that allows users to create, update, search, and delete products while managing prices, taxes, discounts, categories, and product quantities using LocalStorage": "نظام متجاوب لإدارة المنتجات، يتيح للمستخدمين إنشاء المنتجات وتعديلها والبحث عنها وحذفها، مع إدارة الأسعار والضرائب والخصومات والفئات وكميات المنتجات باستخدام LocalStorage.",
-
-    "AI Images Generator": "مولد الصور بالذكاء الاصطناعي",
-    "An AI-powered image generator that allows users to create unique images from text prompts using the OpenAI Images API with a modern and responsive interface": "مولد صور مدعوم بالذكاء الاصطناعي، يتيح للمستخدمين إنشاء صور فريدة من خلال الأوصاف النصية باستخدام OpenAI Images API، مع واجهة حديثة ومتجاوبة.",
-    "AI Generator": "مولد الذكاء الاصطناعي",
-
+    
+    
     "Weather Forecast App": "تطبيق توقعات الطقس",
     "A responsive weather application built with React.js that fetches real-time weather data from an external API, displays current weather conditions, and supports multiple languages": "تطبيق متجاوب للطقس، تم بناؤه باستخدام React.js، ويجلب بيانات الطقس في الوقت الفعلي من API خارجي، ويعرض حالة الطقس الحالية ويدعم عدة لغات.", 
     "Weather API": "واجهة برمجة تطبيقات الطقس",
-
+    
+    
     "Todo List App": "تطبيق قائمة المهام",
-    "A responsive task management application built with React.js, allowing users to add, edit, delete, and manage tasks with persistent data storage and an intuitive user interface": "تطبيق متجاوب لإدارة المهام، تم بناؤه باستخدام React.js، ويتيح للمستخدمين إضافة المهام وتعديلها وحذفها وإدارتها مع حفظ البيانات بشكل دائم وواجهة مستخدم سهلة الاستخدام.",
+    "A responsive task management application built with React.js, allowing users to create, edit, delete, and organize tasks with persistent data storage and a clean, intuitive user interface": "تطبيق متجاوب لإدارة المهام تم تطويره باستخدام React.js، ويتيح للمستخدمين إنشاء المهام وتعديلها وحذفها وتنظيمها، مع حفظ البيانات بشكل دائم وواجهة مستخدم بسيطة وسهلة الاستخدام.",
     "Todo App": "تطبيق المهام",
+    
+    
+    "Productivity": "الإنتاجية",
+    "Drag & Drop | Smarter": "السحب والإفلات | بطريقة أكثر ذكاءً",
+    "A responsive task and idea management app built with HTML, TypeScript, and Tailwind CSS, featuring drag-and-drop functionality, four organizational columns, and LocalStorage to save and restore ideas.": "تطبيق متجاوب لإدارة المهام والأفكار، تم تطويره باستخدام HTML وTypeScript وTailwind CSS، ويتميز بخاصية السحب والإفلات، وأربعة أعمدة لتنظيم المحتوى، بالإضافة إلى استخدام LocalStorage لحفظ الأفكار واستعادتها.",
+    
+    
+    "Calculator": "آلة حاسبة",
+    "Hacker Terminal Calculator": "آلة حاسبة بتصميم واجهة الطرفية",
+    "A responsive hacker-style calculator built with HTML, JavaScript, and Tailwind CSS, featuring a terminal-inspired interface and interactive buttons for performing basic mathematical operations.": "آلة حاسبة متجاوبة بتصميم مستوحى من أسلوب الهاكر، تم تطويرها باستخدام HTML وJavaScript وTailwind CSS، وتتميز بواجهة مستوحاة من الطرفية (Terminal) وأزرار تفاعلية لتنفيذ العمليات الحسابية الأساسية.",
+    
+    
+    "Health & Fitness": "الصحة واللياقة البدنية",
+    "GYM | Your Life": "GYM | أسلوب حياتك",
+    "A responsive fitness website built with React, TypeScript, and Tailwind CSS, featuring a modern landing page, fitness benefits, workout classes, contact section, and interactive navigation with scroll-based state management": "موقع متجاوب للياقة البدنية تم تطويره باستخدام React وTypeScript وTailwind CSS، ويتميز بصفحة هبوط عصرية، وقسم لفوائد اللياقة البدنية، وحصص التمارين، وقسم للتواصل، بالإضافة إلى قائمة تنقل تفاعلية تعتمد على إدارة الحالة أثناء التمرير.",
+    
+    
+    "System": "نظام",
+    "Fatora System APP": "تطبيق نظام الفواتير",
+    "A responsive invoice management system built with JavaScript, featuring product management, CRUD operations, live search, data persistence, input validation, and real-time statistics through a user-friendly interface": "نظام متجاوب لإدارة الفواتير تم تطويره باستخدام JavaScript، ويتميز بإدارة المنتجات، وعمليات الإضافة والعرض والتعديل والحذف (CRUD)، والبحث الفوري، وحفظ البيانات، والتحقق من صحة المدخلات، وعرض الإحصائيات بشكل مباشر من خلال واجهة سهلة الاستخدام.",
+    
+    
+    "Prayer Times": "مواقيت الصلاة",
+    "Prayer Times App": "تطبيق مواقيت الصلاة",
+    "A responsive prayer times application built with JavaScript, displaying daily prayer schedules for different countries using the AlAdhan API, with a clean and user-friendly interface": "تطبيق متجاوب لمواقيت الصلاة تم تطويره باستخدام JavaScript، ويعرض جداول الصلوات اليومية لمختلف الدول باستخدام AlAdhan API، مع واجهة بسيطة وسهلة الاستخدام.",
+    
+    
+    "Product System": "نظام إدارة المنتجات",
+    "A responsive product management system built with JavaScript, featuring CRUD operations, product search, price calculations, tax and discount management, categories, and data persistence using LocalStorage": "نظام متجاوب لإدارة المنتجات تم تطويره باستخدام JavaScript، ويتميز بعمليات الإضافة والعرض والتعديل والحذف (CRUD)، والبحث عن المنتجات، وحساب الأسعار، وإدارة الضرائب والخصومات، وتصنيف المنتجات، وحفظ البيانات باستخدام LocalStorage.",
+    
+    
+    "E-commerce": "التجارة الإلكترونية",
+    "Vintage Decor": "ديكورات بطابع كلاسيكي",
+    "A responsive e-commerce storefront built with HTML, CSS, JavaScript, and Tailwind CSS, showcasing handcrafted fashion, vintage decor, product collections, new arrivals, customer reviews, and an interactive shopping experience.": "واجهة متجر إلكتروني متجاوبة تم تطويرها باستخدام HTML وCSS وJavaScript وTailwind CSS، تعرض منتجات الأزياء المصنوعة يدويًا والديكورات ذات الطابع الكلاسيكي، ومجموعات المنتجات، وأحدث الإضافات، وتقييمات العملاء، مع تجربة تسوق تفاعلية.",
+    
+    
+    "IndorePlants": "متجر النباتات الداخلية",
+    "A responsive plant store website built with HTML, CSS, JavaScript, and Tailwind CSS, featuring indoor and outdoor plants, product collections, customer reviews, and an interactive shopping interface.": "موقع متجاوب لمتجر نباتات تم تطويره باستخدام HTML وCSS وJavaScript وTailwind CSS، ويتميز بعرض النباتات الداخلية والخارجية، ومجموعات المنتجات، وتقييمات العملاء، وواجهة تسوق تفاعلية.",
+    
+    
+    "Game": "لعبة",
+    "Tic-Tac-Toe Game": "لعبة إكس أو",
+    "An interactive Tic-Tac-Toe game built with JavaScript, featuring dynamic gameplay, player interactions, game logic, and LocalStorage integration in a responsive and user-friendly interface": "لعبة إكس-أو (Tic-Tac-Toe) تفاعلية تم تطويرها باستخدام JavaScript، وتتميز بأسلوب لعب ديناميكي، وتفاعل بين اللاعبين، ومنطق برمجي لإدارة اللعبة، بالإضافة إلى التكامل مع LocalStorage، من خلال واجهة متجاوبة وسهلة الاستخدام.",
+    
+    
+    "Reaction Rush Game": "لعبة سرعة رد الفعل",
+    "An interactive reaction speed game built with JavaScript, featuring progressive levels, faster target appearances, smaller targets, and dynamic difficulty to challenge players and test their reaction speed": "لعبة تفاعلية لاختبار سرعة رد الفعل تم تطويرها باستخدام JavaScript، وتتميز بمستويات متدرجة، وظهور الأهداف بشكل أسرع، وأهداف أصغر حجمًا، ومستوى صعوبة ديناميكي لتحدي اللاعبين واختبار سرعة استجابتهم.",
+    
+    
+    "Image Editor": "محرر الصور",
+    "Image Filters APP": "تطبيق فلاتر الصور",
+    "An interactive image editing application built with JavaScript, allowing users to upload images, apply real-time visual filters, adjust image properties, and download edited images through a responsive interface": "تطبيق تفاعلي لتحرير الصور تم تطويره باستخدام JavaScript، ويتيح للمستخدمين رفع الصور، وتطبيق الفلاتر البصرية عليها بشكل فوري، وضبط خصائص الصور، وتنزيل الصور بعد تعديلها من خلال واجهة متجاوبة.",
+    
+    
+    "AI Generator": "مولد الذكاء الاصطناعي",
+    "AI Images Generator": "مولد الصور بالذكاء الاصطناعي",
+    "An AI-powered image generator built with JavaScript, allowing users to create unique images from text prompts using the OpenAI Images API through a modern and responsive interface": "مولّد صور مدعوم بالذكاء الاصطناعي تم تطويره باستخدام JavaScript، ويتيح للمستخدمين إنشاء صور فريدة من خلال الأوصاف النصية باستخدام OpenAI Images API، عبر واجهة عصرية ومتجاوبة.",
+    
+    
+    "Restaurant": "مطعم",
+    "Foodies Restaurant": "مطعم Foodies",
+    "A responsive restaurant landing page built with HTML, CSS, and Bootstrap 5, featuring food sections, menu cards, customer testimonials, FAQ, newsletter subscription, and a modern navigation layout": "صفحة هبوط متجاوبة لمطعم تم تطويرها باستخدام HTML وCSS وBootstrap 5، وتتميز بأقسام متنوعة للأطعمة، وبطاقات قائمة الطعام، وآراء العملاء، والأسئلة الشائعة (FAQ)، والاشتراك في النشرة البريدية، وتصميم عصري لقائمة التنقل.",
+    
+    
+    "Video Platform": "منصة فيديو",
+    "YouTube Clone": "نسخة من يوتيوب",
+    "A responsive YouTube clone built with HTML, CSS, and Bootstrap, featuring a dark theme, video cards, watch pages, channels, subscriptions, history, and library sections": "نسخة متجاوبة من YouTube تم تطويرها باستخدام HTML وCSS وBootstrap، وتتميز بالوضع الداكن، وبطاقات الفيديوهات، وصفحات مشاهدة الفيديو، والقنوات، والاشتراكات، وسجل المشاهدة، وأقسام المكتبة.",
+    
+    
+    "Dashboard": "لوحة التحكم",
+    "Control Dashboard": "لوحة تحكم إدارية",
+    "A modern admin dashboard built with HTML and CSS, featuring responsive layouts, sidebar navigation, statistics cards, product management tables, data visualization, and organized dashboard pages": "لوحة تحكم إدارية عصرية تم تطويرها باستخدام HTML وCSS، وتتميز بتصميمات متجاوبة، وقائمة تنقل جانبية، وبطاقات إحصائية، وجداول لإدارة المنتجات، وعرض البيانات بصريًا، وصفحات منظمة لإدارة لوحة التحكم.",
+    
+    
+    "Landing Page": "صفحة هبوط",
+    "A modern Adidas product landing page built with HTML and CSS, featuring responsive layouts, clean navigation, a product-focused hero section, bold typography, and dynamic gradient backgrounds": "صفحة هبوط عصرية لمنتجات Adidas تم تطويرها باستخدام HTML وCSS، وتتميز بتصميم متجاوب، وقائمة تنقل بسيطة، وقسم رئيسي يركز على عرض المنتج، وخطوط واضحة وجريئة، وخلفيات متدرجة وديناميكية.",    
+    
 
-    "Personal Portfolio": "الموقع الشخصي",
-    "A professional personal portfolio website built with React.js to showcase my work and experience as a Front-End Developer. The website highlights my technical skills, featured projects, services, and professional profile, with a modern, responsive, and user-focused design that reflects my approach to building clean and interactive web experiences.": "موقع شخصي احترافي تم بناؤه باستخدام React.js لعرض أعمالي وخبرتي كمطور Front-End. يسلط الموقع الضوء على مهاراتي التقنية ومشاريعي المميزة وخدماتي وملفي المهني، مع تصميم حديث ومتجاوب يركز على المستخدم ويعكس أسلوبي في بناء تجارب ويب تفاعلية ومنظمة.",
-    "Portfolio": "موقع شخصي",
 
+    "Free-motion": "الحركات والرسوم المتحركة الحرة",
+"Dark-Mode": "الوضع الداكن",
+"Responsive Design": "التصميم المتجاوب",
+"REST API": "واجهات برمجة التطبيقات",
+"Drag & Drop API": "واجهة برمجة التطبيقات للسحب والإفلات",
+"OpenAI API": "واجهة برمجة التطبيقات من OpenAI",
 "=================================================================== Projects ME ===================================================================": "End Step 8",
 
 
@@ -399,11 +479,14 @@
     "I build modern web": "أبني تجارب ويب حديثة",
     "experiences": "تجارب",
     "that are fast": "تتميز بالسرعة",
+    "responsive": "متجاوب",
     "and user-friendly, with a strong focus on clean design and quality code": "وسهلة الاستخدام، مع تركيز كبير على التصميم النظيف وجودة الكود",
 
+    "api integration": "التكامل مع واجهات API",
     "performance optimization": "تحسين الأداء",
 
     "cairo, egypt": "القاهرة، مصر",
+    
 
     "mohamed": "محمد",
     "Built with": "تم بناؤه بـ",

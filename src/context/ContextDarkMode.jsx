@@ -1,5 +1,8 @@
+// Import React Context
 import { createContext } from "react";
 
-const DarkMode = createContext();
+// Create Dark Mode Context
+const ContextDarkMode = createContext();
 
-export default DarkMode;
+// Export Context
+export default ContextDarkMode;

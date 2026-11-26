@@ -1,45 +1,26 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Motion
-// ============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Context
+import DarkMode from "../../context/ContextDarkMode";
 
-// ============================================================
-// Translation
-// ============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-// ============================================================
-// Data
-// ============================================================
+// Import Contact Data
 import { contact } from "../../Data/Footer Component/contactMe.js";
 
-// ============================================================
-// Component
-// ============================================================
 export default function ContactMe() {
-  // ============================================================
   // Dark Mode
-  // ============================================================
-  const { darkMode } = useContext(Mohamed);
+  const { darkMode } = useContext(DarkMode);
 
-  // ============================================================
   // Translation
-  // ============================================================
   const { t } = useTranslation();
 
-  // ============================================================
-  // Icons
-  // ============================================================
+  // Contact Icons
   const contactIcons = {
     location: (
       <svg
@@ -91,45 +72,42 @@ export default function ContactMe() {
     ),
   };
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const titleStyle = `
-    mb-4
-    flex
-    gap-3
-    items-center
-    justify-center
-    md:justify-start
-    font-bold
-    uppercase
-    text-2xl
-    ${darkMode ? "text-red-800" : "text-[#ef5979]"}
-  `;
+  // Contact Me Styles
+  const contactMeStyles = {
+    container: `capitalize`,
 
-  const itemStyle = `
-    mb-4
-    flex
-    items-center
-    justify-center
-    md:justify-start
-  `;
+    title: `
+      mb-4
+      flex
+      gap-3
+      items-center
+      justify-center
+      md:justify-start
+      font-bold
+      font-Jost
+      uppercase
+      text-2xl
+      ${darkMode ? "text-red-800" : "text-[#ef5979]"}
+    `,
 
-  const iconStyle = `
-    me-3
-    [&>svg]:h-5
-    [&>svg]:w-5
-  `;
+    item: `
+      mb-4
+      flex
+      items-center
+      justify-center
+      md:justify-start
+    `,
 
-  // ============================================================
-  // Render
-  // ============================================================
+    icon: `
+      me-3
+      [&>svg]:h-5
+      [&>svg]:w-5
+    `,
+  };
+
   return (
     <motion.div
-      className="capitalize"
-      // ========================================================
-      // Refresh Animation Only
-      // ========================================================
+      className={contactMeStyles.container}
       initial={{
         opacity: 0,
         x: 45,
@@ -144,26 +122,19 @@ export default function ContactMe() {
         ease: "easeOut",
       }}
     >
-      {/* ======================================================
-          Section Title
-      ====================================================== */}
-      <h4 className={titleStyle}>{t("contact")}</h4>
+      {/* Section Title => OK */}
+      <h4 className={contactMeStyles.title}>{t("contact")}</h4>
 
-      {/* /////////////////////////////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* ======================================================
-          Contact Items
-      ====================================================== */}
+      {/* Contact Items => OK */}
       <div>
         {contact.map(({ type, value }, index) => (
           <motion.p
             key={type}
-            className={itemStyle}
-            // ==================================================
-            // Refresh Animation Only
-            // ==================================================
+            className={contactMeStyles.item}
             initial={{
               opacity: 0,
               x: 20,
@@ -178,10 +149,10 @@ export default function ContactMe() {
               ease: "easeOut",
             }}
           >
-            <span className={iconStyle}>{contactIcons[type]}</span>
+            <span className={contactMeStyles.icon}>{contactIcons[type]}</span>
 
-            {/* ///////////////////////////////////////////////////// */}
-            {/* ///////////////////////////////////////////////////// */}
+            {/* ///////////////////////////////////////////////////////////////////////// */}
+            {/* ///////////////////////////////////////////////////////////////////////// */}
 
             {t(value.toLowerCase())}
           </motion.p>

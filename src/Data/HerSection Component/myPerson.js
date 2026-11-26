@@ -8,8 +8,8 @@ export const myPerson = {
 
   Available: "Open to Work",
 
-  Track: "Front-End Developer | React.js",
+  Track: "Front-End | React-TS",
 
-  description_One:
-    "I build modern, responsive, and user-friendly web interfaces with React.js, focusing on clean code, performance, and delivering seamless user experiences",
+description_One:
+  "I build modern, responsive, and user-friendly web applications using React-js and TypeScript, with a focus on clean code, performance, and seamless user experiences",
 };

@@ -1,14 +1,10 @@
 //============================================================
 // Education Data
 //============================================================
-
 export const education = {
   id: 1,
 
-  //==========================================================
   // Education Information
-  //==========================================================
-
   degree: "Bachelor's Degree",
 
   field: "Information Technology Engineering",
@@ -22,17 +18,14 @@ export const education = {
   description:
     "Bachelor's degree in Information Technology Engineering with a comprehensive academic foundation in computer science, software development, information technology, and web development. The program provided both theoretical knowledge and practical experience in software and web development concepts.",
 
-  //==========================================================
   // Certificate
-  //==========================================================
-
   certificate: {
     //========================================================
     // Add your graduation certificate image here
     // Example:
     // image: "/Images/Certificates/Graduation-Certificate.jpg"
     //========================================================
-    image: "/Images/Image My Certificates/education.png",
+    image: "/Images/Image My Certificates/education.jpeg",
 
     //========================================================
     // Add your graduation certificate file/link here

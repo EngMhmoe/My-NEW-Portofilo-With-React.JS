@@ -1,122 +1,99 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Motion
-// ============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Context
+import DarkMode from "../../context/ContextDarkMode";
 
-// ============================================================
-// Translation
-// ============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-// ============================================================
-// Icons
-// ============================================================
+// Import Icons
 import { Heart } from "lucide-react";
 
-// ============================================================
-// Component
-// ============================================================
 export default function BottomHeaderFooter() {
-  // ============================================================
   // Dark Mode
-  // ============================================================
-  const { darkMode } = useContext(Mohamed);
+  const { darkMode } = useContext(DarkMode);
 
-  // ============================================================
   // Translation
-  // ============================================================
   const { t } = useTranslation();
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const containerStyle = `
-  capitalize
-    py-7
-    border-t
-    border-red-500/20
-    flex
-    justify-center
-    items-center
-  `;
+  // Bottom Header Footer Styles
+  const bottomHeaderFooterStyles = {
+    container: `
+      capitalize
+      py-7
+      border-t
+      border-red-400/20
+      flex
+      justify-center
+      items-center
+    `,
 
-  const contentStyle = `
-    container
-    px-6
-  `;
+    content: `
+      container
+      px-6
+    `,
 
-  const bottomContentStyle = `
-    flex
-    flex-col
-    md:flex-row
-    items-center
-    justify-between
-    gap-4
-  `;
+    bottomContent: `
+      flex
+      flex-col
+      md:flex-row
+      items-center
+      justify-between
+      gap-4
+    `,
 
-  const logoStyle = `
-    text-lg
-    font-bold
-    ${darkMode ? "text-red-800" : "text-[#ef5979]"}
-  `;
+    logo: `
+      text-xl
+      font-bold
+      font-Lobster
+      ${darkMode ? "text-red-800" : "text-[#ef5979]"}
+    `,
 
-  const logoNameStyle = `
-    text-foreground
-  `;
+    logoName: `
+      text-foreground
+    `,
 
-  const logoGradientStyle = `
-    gradient-text
-  `;
+    logoGradient: `
+      gradient-text
+    `,
 
-  const copyrightStyle = `
-    text-muted-foreground
-    flex
-    items-center
-    gap-1
-  `;
+    copyright: `
+      text-muted-foreground
+      flex
+      items-center
+      gap-1
+      ${darkMode ? "text-red-800" : "text-orange-100"}
+    `,
 
-  const heartStyle = `
-    w-4
-    h-4
-    text-primary
-    fill-red-500
-  `;
+    heart: `
+      w-5
+      h-5
+      text-primary
+      fill-red-500
+    `,
 
-  const yearStyle = `
-    text-muted-foreground
-    font-mono
-  `;
+    year: `
+      text-muted-foreground
+      font-Lobster
+    `,
 
-  const yearIconStyle = `
-    text-lg
-    font-bold
-    ${darkMode ? "text-red-800" : "text-[#ef5979]"}
-  `;
+    yearIcon: `
+      text-xl
+      font-bold
+      ${darkMode ? "text-red-800" : "text-[#ef5979]"}
+    `,
+  };
 
-  // ============================================================
-  // Render
-  // ============================================================
   return (
-    <div className={containerStyle}>
-      <div className={contentStyle}>
-        {/* ======================================================
-            Footer Bottom Content
-        ====================================================== */}
+    <div className={bottomHeaderFooterStyles.container}>
+      <div className={bottomHeaderFooterStyles.content}>
+        {/* Bottom Content => OK */}
         <motion.div
-          className={bottomContentStyle}
-          // ====================================================
-          // Refresh Animation Only
-          // ====================================================
+          className={bottomHeaderFooterStyles.bottomContent}
           initial={{
             opacity: 0,
             y: 35,
@@ -131,39 +108,38 @@ export default function BottomHeaderFooter() {
             ease: "easeOut",
           }}
         >
-          {/* ==================================================
-              Logo
-          ================================================== */}
-          <a href="#" className={logoStyle}>
-            <span className={logoGradientStyle}>&lt;</span>
+          {/* Logo => OK */}
+          <a href="#" className={bottomHeaderFooterStyles.logo}>
+            <span className={bottomHeaderFooterStyles.logoGradient}>&lt;</span>
 
-            <span className={logoNameStyle}>
+            <span
+              style={{ letterSpacing: "2.5px" }}
+              className={bottomHeaderFooterStyles.logoName}
+            >
               {" "}
               {t("Mohamed".toLowerCase())}{" "}
             </span>
 
-            <span className={logoGradientStyle}>/&gt;</span>
+            <span className={bottomHeaderFooterStyles.logoGradient}>/&gt;</span>
           </a>
 
-          {/* //////////////////////////////////////////////////////////////// */}
-          {/* //////////////////////////////////////////////////////////////// */}
+          {/* ///////////////////////////////////////////////////////////////////////// */}
+          {/* ///////////////////////////////////////////////////////////////////////// */}
 
-          {/* ==================================================
-              Copyright Message
-          ================================================== */}
-          <p className={copyrightStyle}>
-            {t("Built with")} <Heart className={heartStyle} />{" "}
+          {/* Copyright Message => OK */}
+          <p className={bottomHeaderFooterStyles.copyright}>
+            {t("Built with")}{" "}
+            <Heart className={bottomHeaderFooterStyles.heart} />{" "}
             {t("using React")} & {t("Tailwind")}
           </p>
 
-          {/* //////////////////////////////////////////////////////////////// */}
-          {/* //////////////////////////////////////////////////////////////// */}
+          {/* ///////////////////////////////////////////////////////////////////////// */}
+          {/* ///////////////////////////////////////////////////////////////////////// */}
 
-          {/* ==================================================
-              Copyright Year
-          ================================================== */}
-          <p dir="ltr" className={yearStyle}>
-            <span className={yearIconStyle}>©</span> {new Date().getFullYear()}
+          {/* Copyright Year => OK */}
+          <p dir="ltr" className={bottomHeaderFooterStyles.year}>
+            <span className={bottomHeaderFooterStyles.yearIcon}>©</span>{" "}
+            {t(new Date().getFullYear())}
           </p>
         </motion.div>
       </div>

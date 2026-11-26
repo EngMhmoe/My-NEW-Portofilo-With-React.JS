@@ -1,68 +1,48 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Motion
-// ============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Context
+import DarkMode from "../../context/ContextDarkMode";
 
-// ============================================================
-// Translation
-// ============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-// ============================================================
-// Data
-// ============================================================
+// Import Services Data
 import { services } from "../../Data/Footer Component/servicesMe";
 
-// ============================================================
-// Component
-// ============================================================
 export default function ServicesMe() {
-  // ============================================================
   // Dark Mode
-  // ============================================================
-  const { darkMode } = useContext(Mohamed);
+  const { darkMode } = useContext(DarkMode);
 
-  // ============================================================
   // Translation
-  // ============================================================
   const { t } = useTranslation();
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const titleStyle = `
-    mb-4
-    flex
-    gap-3
-    items-center
-    justify-center
-    font-bold
-    uppercase
-    md:justify-start
-    text-2xl
-    ${darkMode ? "text-red-800" : "text-[#ef5979]"}
-  `;
+  // Services Me Styles
+  const servicesMeStyles = {
+    container: `capitalize`,
 
-  const itemStyle = "mb-2";
+    title: `
+      mb-4
+      flex
+      gap-3
+      items-center
+      justify-center
+      font-bold
+      font-Jost
+      uppercase
+      md:justify-start
+      text-2xl
+      ${darkMode ? "text-red-800" : "text-[#ef5979]"}
+    `,
 
-  // ============================================================
-  // Render
-  // ============================================================
+    item: `mb-2`,
+  };
+
   return (
     <motion.div
-      // ========================================================
-      // Refresh Animation Only
-      // ========================================================
       initial={{
         opacity: 0,
         x: 45,
@@ -76,26 +56,19 @@ export default function ServicesMe() {
         delay: 0.2,
         ease: "easeOut",
       }}
-      className="capitalize"
+      className={servicesMeStyles.container}
     >
-      {/* ======================================================
-          Section Title
-      ====================================================== */}
-      <h3 className={titleStyle}>{t("Services".toLowerCase())}</h3>
+      {/* Section Title => OK */}
+      <h3 className={servicesMeStyles.title}>{t("Services".toLowerCase())}</h3>
 
-      {/* /////////////////////////////////////////////////////////////////////////// */}
-      {/* /////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* ======================================================
-          Services List
-      ====================================================== */}
+      {/* Services List => OK */}
       {services.map((service, index) => (
         <motion.p
           key={service}
-          className={index === services.length - 1 ? "" : itemStyle}
-          // ====================================================
-          // Refresh Animation Only
-          // ====================================================
+          className={index === services.length - 1 ? "" : servicesMeStyles.item}
           initial={{
             opacity: 0,
             y: 15,

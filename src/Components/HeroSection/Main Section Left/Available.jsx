@@ -1,81 +1,59 @@
-//============================================================
-// React
-//============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-//============================================================
-// Context
-//============================================================
-import DarkMode from "../../../context/ContextDarkMode";
-
-//============================================================
-// Translation
-//============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-//============================================================
-// Animations
-//============================================================
+// Import Dark Mode Context
+import ContextDarkMode from "../../../context/ContextDarkMode";
+
+// Import Motion
 import { motion } from "motion/react";
 
-//============================================================
-// Component
-//============================================================
 export default function Available({ Available }) {
-  // Dark Mode
-  const { darkMode } = useContext(DarkMode);
+  // Get Dark Mode Context
+  const { darkMode } = useContext(ContextDarkMode);
 
-  // Translation
+  // Get Translation
   const { t } = useTranslation();
 
-  // Styles
-  const availableStyle = `
-    Available
-    flex
-    w-fit
-    items-center
-    gap-1.5
-    rounded-4xl
-    border
-    border-white/20
-    px-3
-    p-1
-    font-bold
-    text-white
-    shadow-lg
-    capitalize
-    ${
-      darkMode
-        ? "bg-[#9d0000] shadow-red-500/40"
-        : "bg-[#290000] shadow-red-500/25"
-    }
-  `;
+  // Available Styles
+  const availableStyles = {
+    container: `
+      Available
+      flex w-fit items-center gap-1.5
+      rounded-4xl
+      border-2 border-red-500/10
+      px-5 p-1.5
+      text-xl
+      font-Lobster 
+      shadow-lg capitalize
+      ${
+        darkMode
+          ? "bg-red-500/20 text-red-500 shadow-red-500/30"
+          : "bg-red-500/10 text-red-400 shadow-red-500/25"
+      }
+    `,
 
-  const statusStyle = "h-2 w-2 rounded-full bg-green-600";
+    status: "h-2.5 w-2.5 mr-1 rounded-full bg-green-500",
+  };
 
   return (
-    // Available For Work Component
     <motion.div
-      initial={{
-        opacity: 0,
-        y: 15,
-      }}
-      animate={{
-        opacity: 1,
-        y: 0,
-      }}
+      initial={{ opacity: 0, y: 15 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{
         duration: 1.5,
         delay: 0.7,
         ease: [0.22, 1, 0.36, 1],
       }}
-      className={availableStyle}
+      className={availableStyles.container}
     >
       {/* Available Status */}
-      <label className={statusStyle}></label>
+      <span className={availableStyles.status} />
 
-      {/* //////////////////////////////////////////////////// */}
-      {/* //////////////////////////////////////////////////// */}
+      {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
+      {/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */}
 
       {/* Available Text */}
       <h1>{t(Available.toLowerCase())}</h1>

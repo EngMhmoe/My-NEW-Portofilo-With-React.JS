@@ -1,89 +1,68 @@
-// ============================================================
-// React Hooks
-// ============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-// ============================================================
-// Motion
-// ============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-// ============================================================
-// Context Provider
-// ============================================================
-import Mohamed from "../../context/ContextDarkMode";
+// Import Context
+import DarkMode from "../../context/ContextDarkMode";
 
-// ============================================================
-// Translation
-// ============================================================
+// Import Translation
 import { useTranslation } from "react-i18next";
 
-// ============================================================
-// Material UI
-// ============================================================
+// Import UI Components
 import GroupIcon from "@mui/icons-material/Group";
 
-// ============================================================
-// Component
-// ============================================================
 export default function AboutMe() {
-  // ============================================================
   // Dark Mode
-  // ============================================================
-  const { darkMode } = useContext(Mohamed);
+  const { darkMode } = useContext(DarkMode);
 
-  // ============================================================
   // Translation
-  // ============================================================
   const { t } = useTranslation();
 
-  // ============================================================
-  // Styles
-  // ============================================================
-  const containerStyle = `
-    flex
-    flex-col
-    justify-center
-    items-center
-    md:flex-col
-    md:justify-start
-    md:items-start
-  `;
+  // About Me Styles
+  const aboutMeStyles = {
+    container: `
+      flex
+      flex-col
+      justify-center
+      items-center
+      md:flex-col
+      md:justify-start
+      md:items-start
+    `,
 
-  const titleStyle = `
-    mb-4
-    flex
-    gap-3
-    items-center
-    justify-center
-    font-bold
-    uppercase
-    md:justify-start
-  `;
+    title: `
+      mb-4
+      flex
+      gap-3
+      items-center
+      md:justify-start
+      justify-center
+      font-bold
+      font-Jost
+      uppercase
+    `,
 
-  const titleTextStyle = `
-    text-2xl
-    ${darkMode ? "text-red-800" : "text-[#f55578]"}
-  `;
+    titleText: `
+      text-2xl
+      ${darkMode ? "text-red-800" : "text-[#f55578]"}
+    `,
 
-  const descriptionStyle = `
-    leading-[1.6]
-    max-w-[400px]
-  `;
+    description: `
+      leading-[1.4]
+      max-w-[400px]
+      font-Lobster
+    `,
 
-  const highlightStyle = `
-    ${darkMode ? "text-red-500" : "text-[#fd8ea6]"}
-  `;
+    highlight: `
+      ${darkMode ? "text-red-500" : "text-[#fd8ea6]"}
+    `,
+  };
 
-  // ============================================================
-  // Render
-  // ============================================================
   return (
     <motion.div
-      className={containerStyle}
-      // ========================================================
-      // Refresh Animation Only
-      // ========================================================
+      className={aboutMeStyles.container}
       initial={{
         opacity: 0,
         x: -45,
@@ -97,32 +76,31 @@ export default function AboutMe() {
         ease: "easeOut",
       }}
     >
-      {/* ======================================================
-          Section Title
-      ====================================================== */}
-      <h2 className={titleStyle}>
+      {/* Section Title => OK */}
+      <h2 className={aboutMeStyles.title}>
         <span className="[&>svg]:h-4 [&>svg]:w-4">
           <GroupIcon />
         </span>
 
-        {/* //////////////////////////////////////////////////// */}
-        {/* //////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////// */}
+        {/* ///////////////////////////////////////////////////////////////////////// */}
 
-        <span className={titleTextStyle}>{t("about me")}</span>
+        <span className={aboutMeStyles.titleText}>{t("about me")}</span>
       </h2>
 
-      {/* ////////////////////////////////////////////////////////////////////////////////////// */}
-      {/* ////////////////////////////////////////////////////////////////////////////////////// */}
-      {/* ////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-      {/* ======================================================
-          Section Description
-      ====================================================== */}
-      <p className={descriptionStyle}>
+      {/* Section Description => OK */}
+      <p
+        style={{ letterSpacing: "1.5px", wordSpacing: "1px" }}
+        className={aboutMeStyles.description}
+      >
         {t("I build modern web")}{" "}
-        <span className={highlightStyle}>{t("experiences")}</span>{" "}
+        <span className={aboutMeStyles.highlight}>{t("experiences")}</span>{" "}
         {t("that are fast")},{" "}
-        <span className={highlightStyle}>{t("responsive")}</span>,{" "}
+        <span className={aboutMeStyles.highlight}>{t("responsive")}</span>,{" "}
         {t(
           "and user-friendly, with a strong focus on clean design and quality code",
         )}

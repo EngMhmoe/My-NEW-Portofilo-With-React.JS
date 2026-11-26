@@ -1,70 +1,55 @@
-//============================================================
-// React
-//============================================================
+// Import React Hooks
 import { useContext } from "react";
 
-//============================================================
-// Context
-//============================================================
-import DarkMode from "../../../context/ContextDarkMode";
+// Import Dark Mode Context
+import ContextDarkMode from "../../../context/ContextDarkMode";
 
-//============================================================
-// Material UI Icons
-//============================================================
+// Import Material UI Icons
 import VerifiedIcon from "@mui/icons-material/Verified";
 
-//============================================================
-// Animations
-//============================================================
+// Import Motion
 import { motion } from "motion/react";
 
-//============================================================
-// Component
-//============================================================
-export default function MyImage({ img }) {
-  // Dark Mode
-  const { darkMode } = useContext(DarkMode);
+export default function MyImage({ Image }) {
+  // Get Dark Mode Context
+  const { darkMode } = useContext(ContextDarkMode);
 
-  // Styles
-  const containerStyle = "Img flex items-center justify-start";
+  // Image Styles
+  const myImageStyles = {
+    container: "Img flex items-center justify-start",
 
-  const imageStyle = darkMode ? "" : "img2 rounded-full";
+    image: darkMode ? "" : "img2 rounded-full",
 
-  const verifiedStyle = {
-    fontSize: "20px",
-    color: "red",
+    verified: {
+      fontSize: "25px",
+      color: "re",
+    },
   };
 
   return (
-    // My Image Component
-    <div className={containerStyle}>
+    <div className={myImageStyles.container}>
       {/* My Image */}
       <motion.img
-        // الحاله الابتدائيه
-        initial={{ transform: "scale(0)" }}
-        // الحاله النهائيه
-        animate={{
-          transform: "scale(1)",
-        }}
-        // خاصيه عادى
+        initial={{ scale: 0 }}
+        animate={{ scale: 1 }}
         transition={{
-          damping: 6,
           type: "spring",
           stiffness: 50,
-          duration: 6,
+          damping: 6,
         }}
-        src={img}
-        alt="MyPhoto"
-        width={80}
-        className={imageStyle}
+        src={Image}
+        alt="Mohamed's Profile"
+        width={100}
+        className={myImageStyles.image}
       />
 
-      {/* ////////////////////////////////////////////////////////////// */}
-      {/* ////////////////////////////////////////////////////////////// */}
+      {/* /////////////////////////////////////////////////////////////////////////// */}
+      {/* /////////////////////////////////////////////////////////////////////////// */}
+      {/* /////////////////////////////////////////////////////////////////////////// */}
 
       {/* Verified Icon */}
       <div className="self-end">
-        <VerifiedIcon color="primary" style={verifiedStyle} />
+        <VerifiedIcon color="primary" style={myImageStyles.verified} />
       </div>
     </div>
   );

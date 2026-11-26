@@ -5,93 +5,60 @@ export const technologies = [
   {
     id: 1,
     title: "Front-End",
-    items: [
-      "HTML5",
-      "CSS3",
-      "Bootstrap 5",
-      "JavaScript (ES6+)",
-      "React.js",
-      "Tailwind CSS",
-      "Responsive Design",
-    ],
+    items: [ "HTML5" , "CSS3" , "JavaScript (ES6+)" , "Regular Expressions (Regex)" , "Bootstrap 5" , "Tailwind CSS" , "TypeScript" ,"Responsive Web Design" ],
   },
 
+  // //////////////////////////////////////////////////////////
   // //////////////////////////////////////////////////////////
 
   {
     id: 2,
     title: "React & State Management",
-    items: [
-      "React Hooks",
-      "useReducer",
-      "Context API",
-      "React Router DOM",
-      "React Query",
-      "Redux",
-    ],
+    items: [ "React-JSX" , "React-TSX" , "React Hooks" , "React Redux" , "Context API" , "Use reducer" , "State Management" , "React Router DOM" , "Component-Based Architecture"],
   },
 
+  // //////////////////////////////////////////////////////////
   // //////////////////////////////////////////////////////////
 
   {
     id: 3,
-    title: "API & Data",
-    items: [
-      "REST APIs",
-      "Axios",
-      "Fetch API",
-      "JSON",
-      "Strapi Back-End",
-      "Firebase",
-    ],
+    title: "APIs & Back-End Integration",
+    items: [ "REST APIs", "Axios APIs" , "Fetch APIs" , "JSON" , "Authentication" , "Strapi Back-End" ],
   },
 
+  // //////////////////////////////////////////////////////////
   // //////////////////////////////////////////////////////////
 
   {
     id: 4,
-    title: "UI & Icons",
+    title: "UI, Animation & Interaction",
     items: [
-      "Material UI",
-      "Material Icons",
-      "DaisyUI",
-      "TW Elements",
-      "React Icons",
-      "Iconify",
-      "Font Awesome",
-      "Google Fonts",
-    ],
+    "Material UI (MUI)" ,
+    "Material Icons" ,
+    "DaisyUI" ,
+    "TW Elements" ,
+    "React Icons" ,
+    "Iconify" ,
+    "Font Awesome" ,
+    "Framer Motion" ,
+    "GSAP" ,
+    "LottieFiles" ,
+    "React Bits" ,
+    "Multi-language (i18next)" ,
+    "Dark Mode Implementation", 
+],
   },
 
+  // //////////////////////////////////////////////////////////
   // //////////////////////////////////////////////////////////
 
   {
     id: 5,
-    title: "Animation & Interaction",
+    title: "Forms & Hosting",
     items: [
-      "Framer Motion",
-      "GSAP",
-      "AOS",
-      "LottieFiles",
-      "WOW.js",
-      "React Bits",
-      "Uiverse",
-    ],
-  },
-
-  // //////////////////////////////////////////////////////////
-
-  {
-    id: 6,
-    title: "Utilities",
-    items: [
-      "Regex",
-      "UUID",
-      "Moment.js",
-      "Day.js",
-      "Formspree",
-      "i18next",
+      "Formspree" ,
+      "Firebase" ,
       "Netlify",
-    ],
+    ]
   },
 ];

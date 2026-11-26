@@ -1,78 +1,38 @@
-//============================================================
-// Style
-//============================================================
+// Import Styles
 import "../../../styles/projectMe.css";
 
-//============================================================
-// Components UI
-//============================================================
-import MineTitle_AND_Description_Section from "../../../UI/MineTitle_AND_Description_Section";
+// Import Projects Section Data
+import { projectsSection } from "../../../Data/Projects Component/projectsSection";
 
-//============================================================
-// Components
-//============================================================
+// Import UI Components
+import SectionHeader_PortfolioContent from "../../../UI/SectionHeader";
 import ContainerProjects from "./ContainerProjects";
 
-//============================================================
-// Component
-//============================================================
 export default function Projects() {
-  //==========================================================
-  // Styles
-  //==========================================================
-  const containerStyle = `
-    flex
-    flex-col
-    gap-20
-  `;
-
-  //==========================================================
-  // Projects Title
-  //==========================================================
-  const projectsTitle = {
-    title1: "Projects I've",
-    title2: "Built",
+  // Projects Section Styles
+  const projectsSectionStyles = {
+    container: `
+      flex
+      flex-col
+      gap-15
+    `,
   };
 
-  //==========================================================
-  // Projects Description
-  //==========================================================
-  const projectsDescription =
-    "Explore the web applications and websites I've built using React.js, modern technologies, and a focus on performance and user experience";
-
-  //==========================================================
-  // Render
-  //==========================================================
   return (
-    <>
-      {/*======================================================
-          Start Component Projects UI
-      ======================================================*/}
-      <div id="projects" className={containerStyle}>
-        {/*====================================================
-            Title And Description Component
-        ====================================================*/}
-        <header>
-          <MineTitle_AND_Description_Section
-            Badge="featured work"
-            Title={projectsTitle}
-            Description={projectsDescription}
-          />
-        </header>
+    <div className={projectsSectionStyles.container}>
+      {/* SectionHeader PortfolioContent => OK */}
+      <SectionHeader_PortfolioContent
+        Badge="featured work"
+        Title={projectsSection.title}
+        Description={projectsSection.description}
+      />
 
-        {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
-        {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
-        {/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
+      {/* ///////////////////////////////////////////////////////////////////////// */}
 
-        {/*====================================================
-            Container Projects Component
-        ====================================================*/}
-        <ContainerProjects />
-      </div>
-
-      {/*======================================================
-          End Component Projects UI
-      ======================================================*/}
-    </>
+      {/* Container Projects => OK */}
+      <ContainerProjects />
+    </div>
   );
 }
